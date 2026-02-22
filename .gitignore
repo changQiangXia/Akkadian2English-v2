@@ -1,0 +1,35 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Python cache/env
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+
+# Notebook / local cache
+.ipynb_checkpoints/
+scripts/__pycache__/
+reports/.ipynb_checkpoints/
+artifacts/.ipynb_checkpoints/
+official_data/.ipynb_checkpoints/
+model/.ipynb_checkpoints/
+
+# Local runtime files
+.autodl/
+.Trash-0/
+outputs_clean.log
+
+# Large artifacts not committed to GitHub
+model/
+outputs/
+artifacts/teammate_handoff_*.tar.gz
+
+# Oversized official raw/aux files (exceed GitHub file size limit)
+official_data/raw/
+official_data/deep-past-initiative-machine-translation/publications.csv
